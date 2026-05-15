@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "84279975230",
+    "project_id": "miappflutter-76ffa",
+    "storage_bucket": "miappflutter-76ffa.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84279975230:android:da636fb3213ab5cda6a06f",
+        "android_client_info": {
+          "package_name": "build.gradle"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtHHY-yZe6VsbAHmyXEsyQitTkTqbhxR0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:84279975230:android:da2babd0f1efbb66a6a06f",
+        "android_client_info": {
+          "package_name": "com.example.mi_app_flutter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBtHHY-yZe6VsbAHmyXEsyQitTkTqbhxR0"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
